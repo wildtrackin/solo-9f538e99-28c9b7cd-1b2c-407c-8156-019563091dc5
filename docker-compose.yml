@@ -1,0 +1,24 @@
+services:
+  bladder:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: bladder-solver:latest
+    container_name: bladder-solver
+    ports:
+      - "8080:8080"
+    environment:
+      PORT: "8080"
+    restart: unless-stopped
+    # Working-memory budget: the tracked solver allocations are bounded to
+    # 32 MiB internally; the container is also hard-capped so the process can
+    # never exceed it. memswap_limit == memory disables swap.
+    mem_limit: 32m
+    memswap_limit: 32m
+    mem_reservation: 16m
+    healthcheck:
+      test: ["CMD", "/app/healthcheck"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+      start_period: 3s

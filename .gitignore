@@ -1,0 +1,11 @@
+# Build artifacts
+solver/*.o
+solver/*.a
+service/*.so
+service/bladderd
+service/healthcheck
+solver/test_benchmark
+tests/cabi_smoke
+
+# Local runtime
+*.log

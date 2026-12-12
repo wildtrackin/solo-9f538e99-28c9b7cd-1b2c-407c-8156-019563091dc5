@@ -1,0 +1,12 @@
+# Build artifacts and local tooling must not enter the Docker build context.
+**/*.o
+**/*.a
+**/*.so
+service/bladderd
+service/healthcheck
+solver/test_benchmark
+.git
+.gitignore
+*.md
+output
+tests/cabi_smoke

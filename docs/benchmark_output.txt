@@ -1,0 +1,11 @@
+=== events (2) ===
+break straps 2 | V=0.956045 | p 45.4239 -> 36.3118
+break straps 1 | V=0.956045 | p 36.3118 -> 32.0900
+=== target points ===
+V=1.1000 p=36.9219 intact 3 4
+V=0.5000 p=16.7827 intact 3 4
+=== convergence ===
+N=1024  breakV: 0.9560 0.9560 | pBefore: 45.4239 36.3118 | pAfter: 36.3118 32.0900 | targetP: 36.9219 16.7827 | FD max|d compliance|=6.224e-07 iters=799 peak=2601000 B
+N=512  breakV: 0.9559 0.9559 | pBefore: 45.4163 36.3027 | pAfter: 36.3027 32.0642 | targetP: 36.8982 16.7719 | FD max|d compliance|=6.224e-07 iters=799 peak=2601000 B
+N=256  breakV: 0.9556 0.9556 | pBefore: 45.4018 36.2852 | pAfter: 36.2852 32.0133 | targetP: 36.8507 16.7503 | FD max|d compliance|=6.224e-07 iters=799 peak=2601000 B
+peak working memory: 2540.0 KiB
